@@ -362,7 +362,7 @@ def bed(x, z, ry, w=1.83, l=2.03, h=.58, frame_mat='wood', linen='bedding', runn
                 zz = z0 + (z1 - z0) * v; d = (u * 2 - 1) * (q + h - fall); r = .05
                 if abs(d) < q - r: xx, yy = d, h + dy
                 else: e = abs(d) - (q - r); a = min(e / r, pi / 2); xx = (q - r + r * math.sin(a) + .012 * max(0, min(1, (e - r) / .15)) * math.sin(zz * 17 + sd)) * (1 if d > 0 else -1); yy = h + dy - r * (1 - math.cos(a)) - max(0, e - r * pi / 2)
-                return xx, yy + .009 * noise.noise(Vector((xx * 4, zz * 5, sd))) + .003 * noise.noise(Vector((xx * 11, zz * 9, sd + 5))), zz
+                return xx, yy + .006 + .009 * noise.noise(Vector((xx * 4, zz * 5, sd))) + .003 * noise.noise(Vector((xx * 11, zz * 9, sd + 5))), zz
             grid(lambda u, v: fn(1 - u, v), 48, max(4, int(abs(z1 - z0) / .06)), m, uv=lambda u, v: (u * 2.6 / sz[0], (z0 + (z1 - z0) * v) / sz[1]))
         cover(.5, D - .06, .006, linen, .34, 1); cover(.95, 1.16, .014, linen, .36, 3)
         if runner: cover(D - .62, D - .055, .016, runner, .3, 2)

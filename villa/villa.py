@@ -29,9 +29,10 @@ wood('floor', (70, 56, 45), size=(1.2, 1.2), planks=6, contrast=.8, rough=.34, g
 wood('plank', (140, 64, 30), size=(1.68, 1.12), planks=8, contrast=1.1, rough=.4, gap=5); wood('deck', (134, 92, 64), size=(1.8, 1.12), planks=8, contrast=1.2, rough=.6, gap=6); wood('bench', (126, 82, 54), contrast=1.2, rough=.6)
 tiles('vtile', (212, 214, 216), tile=(.6, .6), n=(4, 4), grout=(180, 180, 180), joint=2, rough=.35); tiles('showerfloor', (214, 214, 210), tile=(.6, .6), n=(2, 2), joint=2)
 tiles('pool', [(18, 66, 74), (15, 58, 68), (23, 74, 80), (14, 54, 64)], tile=(.05, .05), n=(20, 20), grout=(40, 74, 80), uneven=.016, rough=.18); tiles('coping', (190, 190, 180), tile=(.6, .3), n=(3, 4), rough=.75, joint=3); tiles('paving', (196, 190, 178), tile=(.6, .6), n=(4, 4), rough=.8, joint=6)
-stone('benchstone', [(186, 164, 128), (168, 148, 118), (150, 140, 124), (198, 178, 142), (176, 146, 104)], block=(.30, .22), n=(7, 8), rubble=.9, grout=(150, 142, 128), px=1024); stone('rock', [(158, 118, 66), (112, 100, 86), (190, 128, 58), (96, 86, 78), (140, 104, 66)], block=(.40, .33), n=(5, 6), rubble=.8, grout=(92, 84, 74), px=1024, depth=12); stone('pebble', [(178, 128, 74), (140, 98, 60), (204, 162, 108), (112, 78, 54), (160, 110, 64)], block=(.055, .042), n=(18, 20), rubble=1, grout=(56, 42, 30), px=1024, joint=7, depth=8); stone('crazy', [(178, 150, 112), (164, 128, 86), (188, 166, 132)], block=(.35, .3), n=(5, 5), rubble=1, depth=3, grout=(150, 132, 108), px=768)
+stone('benchstone', [(186, 164, 128), (168, 148, 118), (150, 140, 124), (198, 178, 142), (176, 146, 104)], block=(.30, .22), n=(7, 8), rubble=.9, grout=(150, 142, 128), px=1024); stone('rock', [(158, 118, 66), (112, 100, 86), (190, 128, 58), (96, 86, 78), (140, 104, 66)], block=(.27, .22), n=(6, 7), rubble=.8, grout=(92, 84, 74), px=1024, depth=7); stone('pebble', [(178, 128, 74), (140, 98, 60), (204, 162, 108), (112, 78, 54), (160, 110, 64)], block=(.055, .042), n=(18, 20), rubble=1, grout=(56, 42, 30), px=1024, joint=7, depth=8); stone('crazy', [(178, 150, 112), (164, 128, 86), (188, 166, 132)], block=(.35, .3), n=(5, 5), rubble=1, depth=3, grout=(150, 132, 108), px=768)
 fabric('linen', (222, 210, 196), seam=1); fabric('bedding', (240, 237, 230), 'bedding'); fabric('curtain', (214, 196, 172), 'curtain'); fabric('knit', (206, 178, 142), size=(.3, .3)); fabric('runner', (206, 192, 170)); wicker('rattan', (190, 142, 84)); wicker('basket', (178, 142, 96)); cane('cane', (222, 196, 152)); ground('grass', (78, 96, 42)); ground('soil', (104, 74, 54), 'soil'); ground('gravel', (104, 72, 54), 'gravel')
 L_ = dict(set='canvas', rep=4, fabric=1, relief=1.1, sheen=.35, ao=.6, vary=.02, noao=1, flat=1, nocast=1); material('sheer', srgb(222, 204, 180), .95, 0, both=True, opacity=.74, **L_)   # thick linen: a little light and movement come through
+material('showerblack', srgb(20, 21, 23), .75)
 material('frangi', srgb(92, 134, 62), .5, 0, both=True); material('bark', srgb(118, 106, 90), .9, 0, set='powder', rep=4); material('pinkflower', srgb(206, 70, 104), .6, 0, both=True, flat=1); material('led', srgb(255, 232, 188), .9, 0, noao=1, flat=1, nocast=1, tint=2.2); material('cotton', srgb(226, 216, 200), .95, 0, both=True, set='canvas', rep=4, fabric=1); material('cup', srgb(24, 40, 104), .15); material('lotus', srgb(132, 84, 176), .6, 0, both=True, flat=1); material('heli', srgb(222, 104, 40), .6, 0, both=True, flat=1); material('bottle', srgb(64, 52, 46), .08, 0); material('mosaicblack', srgb(38, 38, 40), .6, 0, set='powder', rep=4)
 slats('drain', (48, 50, 52), pitch=.022, size=(.44, .44), depth=5)
 
@@ -371,7 +372,7 @@ with into('bath'):
     lathe(5.36, 0, 2.06, [(1e-4, 0), (.10, 0), (.13, .16), (.125, .27), (.115, .27), (1e-4, .22)], 'basket', 24); spike(5.36, .24, 2.06, 13, .34, .10, 'darkleaf', .95); mark('plant', 5.24, 5.48, 1.94, 2.18)
     tube([(QX - .03, .84, 2.20), (QX - .05, .80, 2.20), (QX - .05, .25, 2.22)], .010, 'black', 8); tube([(QX - .03, .86, 2.20), (QX - .03, .78, 2.20)], .017, 'black', 8)
     with at(QE - .012, 0, .85, -90):  # black shower
-        tube([(0, .85, .04), (0, 2.14, .04), (0, 2.16, .08), (0, 2.16, .36)], .012, 'black', 8); rbox(-.12, .12, 2.12, 2.135, .25, .49, 'black', .005); rbox(-.14, .14, .84, .89, .015, .07, 'black', .012); rbox(-.13, -.07, 1.42, 1.66, .07, .09, 'black', .01); tube([(-.10, 1.42, .07), (-.16, .9, .09), (-.05, .7, .08), (0, .85, .06)], .007, 'black', 6); rbox(-.025, .025, 1.44, 1.50, .02, .07, 'black', .005)
+        tube([(0, .85, .04), (0, 2.14, .04), (0, 2.16, .08), (0, 2.16, .36)], .012, 'showerblack', 8); rbox(-.12, .12, 2.12, 2.135, .25, .49, 'showerblack', .005); rbox(-.14, .14, .84, .89, .015, .07, 'showerblack', .012); rbox(-.13, -.07, 1.42, 1.66, .07, .09, 'showerblack', .01); tube([(-.10, 1.42, .07), (-.16, .9, .09), (-.05, .7, .08), (0, .85, .06)], .007, 'showerblack', 6); rbox(-.025, .025, 1.44, 1.50, .02, .07, 'showerblack', .005)
     for i, x in enumerate((6.66, 6.42, 6.18, 5.96, 5.78)): r = .056 + .010 * (i % 3); tube([(x + .02 * math.sin(i * 3 + k), 2.34 + .015 * math.sin(k * 1.7 + i), -.14 + k * (QZ + .12) / 6) for k in range(7)], r, 'log', 12)
     spot_black(5.0, 2.4, 2.05); beam((5.89, .80, 1.0), (5.89, 2.3, 1.0), .012, .02, 'black')
 with into('bath', 'lm'), at(5.63, .80, .36): [box(*q, 'ceramic', skip='D') for q in ((-.17, .17, 0, .03, -.235, .235), (-.185, -.17, 0, .135, -.25, .25), (.17, .185, 0, .135, -.25, .25), (-.17, .17, 0, .135, -.25, -.235), (-.17, .17, 0, .135, .235, .25))]
@@ -454,10 +455,10 @@ with into('garden'):
 bed_of('broad', 'poolside', -.80, -.30, .9, 5.9, GR, per_m2=3.6, h=1.3); bed_of('broad', 'veranda', 4.5, 5.2, 4.6, 6.3, GR, per_m2=5, h=.9); bed_of('ginger', 'garden', 4.95, 7.3, 3.5, 4.15, .05, per_m2=6, h=1.5); bed_of('broad', 'garden', 5.0, 6.6, 4.5, 5.1, GR, per_m2=3, h=.6)
 bed_of('heliconia', 'poolside', -4.55, -3.85, -.68, -.1, PL, per_m2=12, h=2.3); bed_of('heliconia', 'poolside', -1.18, -.55, -.68, -.15, PL, per_m2=12, h=2.1); bed_of('broad', 'poolside', -5.1, -4.72, -.3, .5, PL, per_m2=7, h=.6)
 bed_of('broad', 'poolside', -9.5, -7.9, 1.55, 2.0, PL, per_m2=4, h=.7); bed_of('fern', 'poolside', -5.7, -4.95, 2.85, 3.5, PL, per_m2=7, h=.55)
-bed_of('heliconia', 'garden', -3.6, 11.6, 10.45, 11.1, GR, per_m2=4.5, h=2.4); bed_of('ginger', 'garden', .5, 11.6, 10.0, 10.5, GR, per_m2=4, h=1.5); bed_of('broad', 'garden', 8.0, 11.9, 4.2, 4.8, GR, per_m2=4, h=1.0); bed_of('ginger', 'garden', 12.0, 12.4, 8.7, 10.4, GR, per_m2=5, h=1.4)
+bed_of('heliconia', 'garden', -2.2, 11.6, 10.5, 11.1, GR, per_m2=4.5, h=2.4); bed_of('ginger', 'garden', .5, 11.6, 10.0, 10.5, GR, per_m2=4, h=1.5); bed_of('broad', 'garden', 8.0, 11.9, 4.2, 4.8, GR, per_m2=4, h=1.0); bed_of('ginger', 'garden', 12.0, 12.4, 8.7, 10.4, GR, per_m2=5, h=1.4)
 lawn('garden', -.87, 1.0, TE + .05, 7.9, GR); lawn('garden', 1.0, 6.4, TE + .05, 9.0, GR); lawn('garden', 2.2, 6.4, 9.0, 9.95, GR); lawn('garden', -.87, -.2, S0, TE, GR)
 palm('garden', 1.6, 10.6, GR, 5.2, 2.3); palm('garden', 6.8, 10.7, GR, 4.4, 2.1); tree('garden', 4.4, 11.9, GR, 5.0, 1.7); tree('garden', 10.2, 11.9, GR, 5.2, 1.8); tree('garden', -2.0, 12.3, GR, 4.6, 1.5)
-tree('garden', 5.9, 5.3, GR, 2.3, .75); tree('garden', -13.4, 6.9, PL, 4.6, 1.5)
+bed_of('ginger', 'garden', 5.9, 6.5, 4.5, 5.1, GR, per_m2=6, h=1.2); tree('garden', -13.4, 6.9, PL, 4.6, 1.5)
 with into('poolside'): frangipani(-5.28, 3.25, PL, 2.9, 4)
 with into('garden'): frangipani(-.25, 7.35, GR, 1.9, 11, 1)
 with into('dining'): tube([(-12.75, PL, 6.5), (-12.7, .6, 6.4), (-12.85, 1.5, 6.7), (-12.7, 2.6, 6.5)], .13, 'bark', 12, r2=.09); tube([(-12.85, 1.4, 6.7), (-13.1, 2.1, 7.2), (-13.2, 2.7, 7.4)], .07, 'bark', 9); mark('fx', -12.95, -12.5, 6.3, 6.8)
@@ -466,8 +467,9 @@ palm('garden', -6.6, -4.6, GR, 8.2, 2.4, seen='far'); palm('garden', 15.2, 3.0, 
 leafshade((1.2, VF, 6.1), (1, 0, .3)); leafshade((-.18, 1.3, 2.4), (0, -.4, 1))
 
 # ---------- stops in the room bar ----------
+L['start'] = 'bedside'  # the tour opens on the bed under the arch
 spot('bed1', 'Ground-floor bedroom', 3.30, .62, 129, -5); spot('bedside', 'Bed and desk', 3.05, 3.42, 49, -3)
-spot('loft', 'Loft bedroom', 2.45, 2.75, 124, 4, y=LF); spot('balcony', 'Balcony', 2.0, 5.25, 168, -12, y=LF)
-spot('bath', 'Bathroom', 4.93, .38, 229, -4); spot('veranda', 'Veranda', 2.05, 9.3, 2, 6, y=GR)
-spot('pool', 'Pool', -4.95, 10.35, 311, -3, y=PL); spot('deck', 'Pool deck', -5.6, 7.4, 348, -7, y=PL); spot('garden', 'Garden', 9.6, 8.4, 72, 2, y=GR); spot('dining', 'Restaurant', -6.45, 7.0, 104, -4, y=PL)
+spot('loft', 'Loft bedroom', 2.62, 2.68, 120, -13, y=LF, fov=74); spot('balcony', 'Balcony', 2.0, 5.25, 168, -12, y=LF)
+spot('bath', 'Bathroom', 4.66, .36, 232, -11, fov=78); spot('veranda', 'Veranda', 2.05, 9.3, 2, 6, y=GR)
+spot('pool', 'Pool', -4.95, 10.35, 311, -3, y=PL); spot('deck', 'Pool deck', -5.6, 7.4, 348, -7, y=PL); spot('garden', 'Garden', 7.6, 9.2, 58, 5, y=GR); spot('dining', 'Restaurant', -6.45, 7.0, 104, -4, y=PL)
 finish()
