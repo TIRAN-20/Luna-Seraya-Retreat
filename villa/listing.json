@@ -1,0 +1,369 @@
+{
+ "link": "https://www.airbnb.com/rooms/1813164321346828169",
+ "name": "Luna – Seraya Retreat",
+ "kind": "Entire cabin",
+ "summary": "Cabin in Unawatuna · ★5.0 · 2 bedrooms · 2 beds · 1 bath",
+ "place": "Unawatuna",
+ "guests": 4,
+ "description": "Escape to Luna Cabana at Seraya Retreat, a peaceful tropical hideaway in Unawatuna. Enjoy a unique two-story cabana featuring comfortable bedrooms across two floors, surrounded by a relaxing natural setting. Unwind by the swimming pool, enjoy delicious meals at our on-site restaurant, and experience the warmth of Sri Lankan hospitality. Perfect for couples, families and travelers seeking a relaxing getaway.\n\nThe space\nLuna is a private two-storey cabana at Seraya Retreat. Guests have exclusive access to the entire cabana, including its two bedrooms and private bathroom. The property also features a shared swimming pool, an on-site restaurant and peaceful outdoor surroundings.\n\nGuest access\nGuests have exclusive access to the entire Luna Cabana, including both floors, bedrooms and private bathroom. The swimming pool, restaurant and shared outdoor areas are available to guests of Seraya Retreat.\n\nOther things to note\nPlease note that the swimming pool, restaurant and certain outdoor areas are shared facilities. The cabana is arranged over two floors and guests will need to use stairs. Please contact us if you need any additional information before booking.",
+ "highlights": [],
+ "rating": {
+  "__typename": "DemandReviewRatingStats",
+  "ratingAverage": 5,
+  "ratingCount": "5"
+ },
+ "rooms": [
+  {
+   "name": "Dining area",
+   "about": []
+  },
+  {
+   "name": "Bedroom 1",
+   "about": [
+    "King bed",
+    "Air conditioning",
+    "Bed linens",
+    "Clothing storage",
+    "Essentials",
+    "TV",
+    "Housekeeping",
+    "Hot water",
+    "Hot water kettle",
+    "Pool",
+    "Wifi"
+   ]
+  },
+  {
+   "name": "Bedroom 2",
+   "about": [
+    "Double bed",
+    "Air conditioning",
+    "Housekeeping",
+    "Clothing storage",
+    "Hot water",
+    "Long term stays allowed",
+    "Pool",
+    "TV",
+    "Wifi"
+   ]
+  },
+  {
+   "name": "Exterior",
+   "about": []
+  },
+  {
+   "name": "Pool",
+   "about": []
+  },
+  {
+   "name": "Additional photos",
+   "about": []
+  }
+ ],
+ "sleeping": [
+  {
+   "name": "Bedroom 1",
+   "beds": [
+    "1 king bed"
+   ]
+  },
+  {
+   "name": "Bedroom 2",
+   "beds": [
+    "1 double bed"
+   ]
+  }
+ ],
+ "amenities": {
+  "Bathroom": [
+   "Bidet",
+   "Hot water"
+  ],
+  "Bedroom and laundry": [
+   "Essentials",
+   "Bed linens",
+   "Clothing storage"
+  ],
+  "Entertainment": [
+   "TV"
+  ],
+  "Heating and cooling": [
+   "Air conditioning"
+  ],
+  "Internet and office": [
+   "Wifi",
+   "Dedicated workspace"
+  ],
+  "Kitchen and dining": [
+   "Hot water kettle"
+  ],
+  "Outdoor": [
+   "Outdoor furniture"
+  ],
+  "Parking and facilities": [
+   "Pool"
+  ],
+  "Services": [
+   "Smoking allowed",
+   "Long term stays allowed",
+   "Housekeeping"
+  ],
+  "What's not offered": []
+ },
+ "rules": [
+  "Up to 4 overnight guests",
+  "Smoking allowed outdoors only",
+  "During the stay"
+ ],
+ "latitude": 6.023,
+ "longitude": 80.2539,
+ "photos": [
+  {
+   "room": "Dining area",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/29b02cb0-09ac-48a4-97af-3afa12e921bc.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "01-dining-area.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Dining area",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/01b97325-dc05-4e13-8b77-c5a05e368ce0.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "02-dining-area.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Bedroom 1",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/134592f0-a0aa-4bac-93c1-42a1ff8659fe.jpeg",
+   "caption": "",
+   "width": 4500,
+   "height": 6000,
+   "tags": [],
+   "file": "03-bedroom-1.jpg",
+   "size": [
+    2560,
+    3413
+   ]
+  },
+  {
+   "room": "Bedroom 1",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/80936db4-2265-4496-8136-085ea9b906a9.jpeg",
+   "caption": "",
+   "width": 1280,
+   "height": 853,
+   "tags": [],
+   "file": "04-bedroom-1.jpg",
+   "size": [
+    1440,
+    960
+   ]
+  },
+  {
+   "room": "Bedroom 1",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/5307ac5a-ac9a-4f52-ae87-ee40a24b7fc9.jpeg",
+   "caption": "",
+   "width": 4000,
+   "height": 6000,
+   "tags": [],
+   "file": "05-bedroom-1.jpg",
+   "size": [
+    2560,
+    3839
+   ]
+  },
+  {
+   "room": "Bedroom 2",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/37b94339-1715-4b60-a5dd-df3364d174b8.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "06-bedroom-2.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Bedroom 2",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/e73db4c2-3c92-4288-97de-b671e46997d7.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "07-bedroom-2.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Bedroom 2",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/db707c34-d044-4711-8b4c-623d91858661.jpeg",
+   "caption": "",
+   "width": 1600,
+   "height": 1066,
+   "tags": [],
+   "file": "08-bedroom-2.jpg",
+   "size": [
+    1920,
+    1279
+   ]
+  },
+  {
+   "room": "Exterior",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/8bdcecbd-c3c0-487b-8c78-e5fcd1be554c.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 3375,
+   "tags": [],
+   "file": "09-exterior.jpg",
+   "size": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "room": "Exterior",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/61a3c006-293a-4b98-81c6-8961f3b6a23b.jpeg",
+   "caption": "",
+   "width": 5215,
+   "height": 6000,
+   "tags": [],
+   "file": "10-exterior.jpg",
+   "size": [
+    2560,
+    2945
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/56a72988-3292-4053-b4f2-e3e1e2c7472a.jpeg",
+   "caption": "",
+   "width": 4845,
+   "height": 3375,
+   "tags": [],
+   "file": "11-pool.jpg",
+   "size": [
+    2560,
+    1783
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/4a0baeae-a1f5-4abe-bdf3-001b8ea78dc3.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "12-pool.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/2a403e51-0cd4-4eac-bfca-5076428ee5e3.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "13-pool.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/a34f91d0-fef3-43d3-af58-829c1b37a6c8.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "14-pool.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/c560614f-0482-44d3-9c17-3b696b68116a.jpeg",
+   "caption": "",
+   "width": 6000,
+   "height": 4000,
+   "tags": [],
+   "file": "15-pool.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Pool",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/6315f4f0-a468-4a32-b92d-deeaa5e02653.jpeg",
+   "caption": "",
+   "width": 5868,
+   "height": 3912,
+   "tags": [],
+   "file": "16-pool.jpg",
+   "size": [
+    2560,
+    1707
+   ]
+  },
+  {
+   "room": "Additional photos",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/89e389f9-b454-4cf6-b3e4-6f7648f460c6.jpeg",
+   "caption": "",
+   "width": 4500,
+   "height": 6000,
+   "tags": [],
+   "file": "17-additional-photos.jpg",
+   "size": [
+    2560,
+    3413
+   ]
+  },
+  {
+   "room": "Additional photos",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/eddf130b-aa27-4aa1-a1ab-e23b23ac88ae.jpeg",
+   "caption": "",
+   "width": 4000,
+   "height": 6000,
+   "tags": [],
+   "file": "18-additional-photos.jpg",
+   "size": [
+    2560,
+    3839
+   ]
+  },
+  {
+   "room": "Additional photos",
+   "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1813164321346828169/original/86d9d4bb-7852-45fa-a221-422dcd3c12b9.jpeg",
+   "caption": "",
+   "width": 4500,
+   "height": 6000,
+   "tags": [],
+   "file": "19-additional-photos.jpg",
+   "size": [
+    2560,
+    3413
+   ]
+  }
+ ]
+}
