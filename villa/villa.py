@@ -25,14 +25,14 @@ def U(x): return RI - SL * abs(x - XC)  # underside of the roof
 # ---------- surfaces ----------
 paint('wall', (232, 222, 206)); paint('ceil', (236, 230, 220)); paint('cool', (214, 214, 212)); paint('skirting', (98, 96, 92)); paint('stucco', (236, 234, 225), 'stucco'); paint('boundary', (224, 205, 172), 'stucco'); paint('grey', (150, 152, 150), 'stucco'); paint('plinth', (160, 158, 148), 'cement'); paint('pot', (172, 160, 142), 'cement'); paint('dado', (98, 96, 84))
 cement('pillar', (158, 157, 147), cloud=.06, rough=.6, round=.01); cement('loftfloor', (160, 164, 162), cloud=.09, rough=.3, polish=.55); cement('cemfloor', (168, 158, 142), cloud=.05, rough=.5); cement('niche', (212, 194, 168), cloud=.05, rough=.7); cement('bathceil', (166, 166, 160), cloud=.06, rough=.7); cement('granite', (44, 43, 42), cloud=.16, rough=.18, polish=.8)
-wood('floor', (80, 67, 57), size=(1.2, 1.2), planks=6, contrast=.8, rough=.34, gap=3, mirror=1); wood('wood', (178, 108, 54)); wood('teak', (162, 92, 48), rough=.4); wood('door', (96, 50, 30), grain='v'); wood('dark', (88, 46, 29), grain='v'); wood('tread', (150, 90, 52), contrast=1.2, rough=.3, polish=.4); wood('riser', (172, 110, 64)); wood('counterwood', (128, 74, 44), contrast=1.2, rough=.3, polish=.3); wood('beam', (136, 68, 36)); wood('post', (168, 100, 50), grain='v', contrast=.7); wood('log', (92, 84, 76), contrast=1.5, rough=.8)
-wood('plank', (142, 70, 37), size=(1.68, 1.12), planks=8, contrast=1.1, rough=.4, gap=5); wood('deck', (134, 92, 64), size=(1.8, 1.12), planks=8, contrast=1.2, rough=.6, gap=6); wood('bench', (126, 82, 54), contrast=1.2, rough=.6)
+wood('floor', (70, 56, 45), size=(1.2, 1.2), planks=6, contrast=.8, rough=.34, gap=3, mirror=1); wood('wood', (178, 108, 54)); wood('teak', (162, 92, 48), rough=.4); wood('door', (96, 50, 30), grain='v'); wood('dark', (88, 46, 29), grain='v'); wood('tread', (150, 90, 52), contrast=1.2, rough=.42); wood('riser', (172, 110, 64)); wood('counterwood', (128, 74, 44), contrast=1.2, rough=.3, polish=.3); wood('beam', (136, 68, 36)); wood('post', (168, 100, 50), grain='v', contrast=.7); wood('log', (92, 84, 76), contrast=1.5, rough=.8)
+wood('plank', (140, 64, 30), size=(1.68, 1.12), planks=8, contrast=1.1, rough=.4, gap=5); wood('deck', (134, 92, 64), size=(1.8, 1.12), planks=8, contrast=1.2, rough=.6, gap=6); wood('bench', (126, 82, 54), contrast=1.2, rough=.6)
 tiles('vtile', (212, 214, 216), tile=(.6, .6), n=(4, 4), grout=(180, 180, 180), joint=2, rough=.35); tiles('showerfloor', (214, 214, 210), tile=(.6, .6), n=(2, 2), joint=2)
 tiles('pool', [(18, 66, 74), (15, 58, 68), (23, 74, 80), (14, 54, 64)], tile=(.05, .05), n=(20, 20), grout=(40, 74, 80), uneven=.016, rough=.18); tiles('coping', (190, 190, 180), tile=(.6, .3), n=(3, 4), rough=.75, joint=3); tiles('paving', (196, 190, 178), tile=(.6, .6), n=(4, 4), rough=.8, joint=6)
-stone('benchstone', [(186, 164, 128), (168, 148, 118), (150, 140, 124), (198, 178, 142), (176, 146, 104)], block=(.30, .22), n=(7, 8), rubble=.9, grout=(150, 142, 128)); stone('rock', [(158, 118, 66), (112, 100, 86), (190, 128, 58), (96, 86, 78), (140, 104, 66)], block=(.40, .33), n=(5, 6), rubble=.8, grout=(92, 84, 74), depth=12); stone('pebble', [(178, 128, 74), (140, 98, 60), (204, 162, 108), (112, 78, 54), (160, 110, 64)], block=(.055, .042), n=(18, 20), rubble=1, grout=(56, 42, 30), joint=7, depth=8); stone('crazy', [(178, 150, 112), (164, 128, 86), (188, 166, 132)], block=(.35, .3), n=(5, 5), rubble=1, depth=3, grout=(150, 132, 108))
+stone('benchstone', [(186, 164, 128), (168, 148, 118), (150, 140, 124), (198, 178, 142), (176, 146, 104)], block=(.30, .22), n=(7, 8), rubble=.9, grout=(150, 142, 128), px=1024); stone('rock', [(158, 118, 66), (112, 100, 86), (190, 128, 58), (96, 86, 78), (140, 104, 66)], block=(.40, .33), n=(5, 6), rubble=.8, grout=(92, 84, 74), px=1024, depth=12); stone('pebble', [(178, 128, 74), (140, 98, 60), (204, 162, 108), (112, 78, 54), (160, 110, 64)], block=(.055, .042), n=(18, 20), rubble=1, grout=(56, 42, 30), px=1024, joint=7, depth=8); stone('crazy', [(178, 150, 112), (164, 128, 86), (188, 166, 132)], block=(.35, .3), n=(5, 5), rubble=1, depth=3, grout=(150, 132, 108), px=768)
 fabric('linen', (222, 210, 196), seam=1); fabric('bedding', (240, 237, 230), 'bedding'); fabric('curtain', (214, 196, 172), 'curtain'); fabric('knit', (206, 178, 142), size=(.3, .3)); fabric('runner', (206, 192, 170)); wicker('rattan', (190, 142, 84)); wicker('basket', (178, 142, 96)); cane('cane', (222, 196, 152)); ground('grass', (78, 96, 42)); ground('soil', (104, 74, 54), 'soil'); ground('gravel', (104, 72, 54), 'gravel')
 L_ = dict(set='canvas', rep=4, fabric=1, relief=1.1, sheen=.35, ao=.6, vary=.02, noao=1, flat=1, nocast=1); material('sheer', srgb(222, 204, 180), .95, 0, both=True, opacity=.74, **L_)   # thick linen: a little light and movement come through
-material('frangi', srgb(66, 104, 48), .5, 0, both=True); material('bark', srgb(140, 130, 116), .9, 0, set='powder', rep=4); material('pinkflower', srgb(206, 70, 104), .6, 0, both=True, flat=1); material('led', srgb(255, 232, 188), .9, 0, noao=1, flat=1, nocast=1, tint=2.2); material('cotton', srgb(226, 216, 200), .95, 0, both=True, set='canvas', rep=4, fabric=1); material('cup', srgb(24, 40, 104), .15); material('lotus', srgb(132, 84, 176), .6, 0, both=True, flat=1); material('heli', srgb(222, 104, 40), .6, 0, both=True, flat=1); material('bottle', srgb(64, 52, 46), .08, 0); material('mosaicblack', srgb(38, 38, 40), .6, 0, set='powder', rep=4)
+material('frangi', srgb(92, 134, 62), .5, 0, both=True); material('bark', srgb(118, 106, 90), .9, 0, set='powder', rep=4); material('pinkflower', srgb(206, 70, 104), .6, 0, both=True, flat=1); material('led', srgb(255, 232, 188), .9, 0, noao=1, flat=1, nocast=1, tint=2.2); material('cotton', srgb(226, 216, 200), .95, 0, both=True, set='canvas', rep=4, fabric=1); material('cup', srgb(24, 40, 104), .15); material('lotus', srgb(132, 84, 176), .6, 0, both=True, flat=1); material('heli', srgb(222, 104, 40), .6, 0, both=True, flat=1); material('bottle', srgb(64, 52, 46), .08, 0); material('mosaicblack', srgb(38, 38, 40), .6, 0, set='powder', rep=4)
 slats('drain', (48, 50, 52), pitch=.022, size=(.44, .44), depth=5)
 
 @T.recipe
@@ -63,7 +63,7 @@ patchwork('patchwork')
 @T.recipe
 def veined(name, color, dark, light, tile=(1.2, .6), n=(1, 2), veins=1., rough=.3, lean=1, joint=2, **look):
     """Large stone-look tiles with fine slanting veins."""
-    size = (tile[0] * n[0], tile[1] * n[1]); W_, H = T.pixels(size, 1400); r = T.rng(name); a = T.noise(r, H, W_, 1.0, 5, 60, ax=.25, ay=2.2); b = T.noise(r, H, W_, 1.3, 2, 20, ax=.5, ay=1.6); f = T.noise(r, H, W_, .5, 60); sh = lambda q: np.stack([np.roll(q[:, x], int(round(lean * x * H / W_)) % H) for x in range(W_)], 1); a, b = sh(a), sh(b)
+    size = (tile[0] * n[0], tile[1] * n[1]); W_, H = T.pixels(size, 1400); r = T.rng(name); a = T.noise(r, H, W_, 1.0, 5, 60, ax=.55, ay=1.5); b = T.noise(r, H, W_, 1.3, 2, 20, ax=.7, ay=1.3); f = T.noise(r, H, W_, .5, 60); sh = lambda q: np.stack([np.roll(q[:, x], int(round(lean * x * H / W_)) % H) for x in range(W_)], 1); a, b = sh(a), sh(b)
     t = np.clip(b * .22 + a * .16 * veins, -.9, .9)[..., None]; c = T.rgb(color) * (1 - np.abs(t)) + np.where(t > 0, T.rgb(light), T.rgb(dark)) * np.abs(t); c = c * (1 + f * .03)[..., None]; y, x = np.mgrid[0:H, 0:W_]; d = np.minimum(np.minimum(x % (W_ / n[0]), W_ / n[0] - x % (W_ / n[0])) * size[0] / W_, np.minimum(y % (H / n[1]), H / n[1] - y % (H / n[1])) * size[1] / H) * 1000; g = np.clip(d / joint - .4, 0, 1); c = c * (.55 + .45 * g)[..., None]
     T.write(name, size, np.clip(c, 0, 1).astype(np.float32), (a * .15 + g * 1.2).astype(np.float32), rough + .04 * f); return T.done(name, size, rough, dict(vary=.03, **look))
 veined('marble', (152, 164, 176), (104, 116, 130), (196, 204, 212)); veined('bathfloor', (126, 112, 98), (78, 70, 64), (164, 148, 130), tile=(.6, .6), n=(2, 2), veins=1.3, rough=.42, lean=-1)
@@ -110,11 +110,11 @@ def frangipani(x, z, y, h, seed, flowers=0):
     """Frangipani as in the photos: bare grey forks that bend upwards, a few long leaves only at the tips."""
     import random; q = random.Random(seed)
     def leaf(p, a, t, l, w):
-        d = Vector((math.cos(a) * math.cos(t), math.sin(t), math.sin(a) * math.cos(t))); sd = Vector((-math.sin(a), 0, math.cos(a))); f = lambda u, v: tuple(p + d * (l * v) + Vector((0, -.35 * l * v * v, 0)) + sd * ((u - .5) * w * math.sin(pi * min(1, v * .96 + .04)) ** .8) + Vector((0, abs(u - .5) * w * .35, 0))); grid(f, 2, 5, 'frangi', uv=lambda u, v: (u, v))
+        d = Vector((math.cos(a) * math.cos(t), math.sin(t), math.sin(a) * math.cos(t))); sd = Vector((-math.sin(a), 0, math.cos(a))); f = lambda u, v: tuple(p + d * (l * v) + Vector((0, -.22 * l * v * v, 0)) + sd * ((u - .5) * w * math.sin(pi * min(1, v * .96 + .04)) ** .8) + Vector((0, abs(u - .5) * w * .35, 0))); grid(f, 2, 5, 'frangi', uv=lambda u, v: (u, v))
     def go(p, d, l, rad, k):
         m = p + d * l * .55 + Vector((q.uniform(-.04, .04), 0, q.uniform(-.04, .04))); e = p + (d + Vector((0, .28, 0))).normalized() * l; tube([tuple(p), tuple(m), tuple(e)], rad, 'bark', 8, r2=rad * .72)
         if k == 0:
-            for i in range(7): leaf(e, i * 2.4 + q.random(), q.uniform(.1, .8), q.uniform(.20, .30) * (.7 + h * .12), .085)
+            for i in range(7): leaf(e, i * 2.4 + q.random(), q.uniform(.35, 1.05), q.uniform(.20, .30) * (.7 + h * .12), .085)
             if flowers and q.random() < .5:
                 for i in range(9): a = i * 2.4; c = e + Vector((.05 * math.cos(a) * (i % 3) * .6, .07 + .015 * (i % 4), .05 * math.sin(a) * (i % 3) * .6)); quad([tuple(c + Vector((.028 * math.cos(b), .006, .028 * math.sin(b)))) for b in (0, 1.57, 3.14, 4.71)], 'pinkflower', (0, 1, 0))
             return
@@ -140,7 +140,9 @@ def sweep(line, prof, m):
     N = len(line); L2 = [Vector(q) for q in line]; n = []
     for i in range(N): d = (L2[min(i + 1, N - 1)] - L2[max(i - 1, 0)]).normalized(); n.append(Vector((d.y, -d.x)))
     for (u0, w0), (u1, w1) in zip(prof, prof[1:]):
-        for i in range(N - 1): P4 = [(*(L2[j] + n[j] * u), w) for j, u, w in ((i, u0, w0), (i + 1, u0, w0), (i + 1, u1, w1), (i, u1, w1))]; e = (n[i].x, n[i].y, 0); quad(P4, m, (0, 0, 1) if abs(w0 - w1) < 1e-6 else tuple(-q for q in e) if u0 < .02 and u0 < 0 else e)
+        f = lambda u, v: (lambda i, q: (*(L2[i] + n[i] * (u0 + (u1 - u0) * q)), w0 + (w1 - w0) * q))(int(round(u * (N - 1))), v)
+        k = N // 2; t = Vector((*(L2[k + 1] - L2[k]), 0)).cross(Vector((*(n[k] * (u1 - u0)), w1 - w0))); want = Vector((0, 0, 1)) if abs(w0 - w1) < 1e-6 else Vector((*n[k], 0)) * (-1 if u0 < 0 else 1)
+        grid(f if t.dot(want) > 0 else (lambda u, v: f(u, 1 - v)), N - 1, 1, m, smooth=False, uv=lambda u, v: (u * 4, v * .1))
 
 # ---------- ground ----------
 SX0, SX1, SZ0, SZ1 = -14, 14, -1.4, 11.4
@@ -181,7 +183,7 @@ carve(-4.25, -.885, PL, 9, .29, 9.71, 'poolside', 'boundary', 'coping'); pool('p
 # neighbours that the photos show: boundary walls, the tall grey wall behind, the upper storey over the restaurant, the second cabana
 solid(-4.9, 4.2, -.5, 1.95, -.95, -.75, 'boundary'); solid(4.2, 13.5, -.5, 5.2, -1.3, -.60, 'grey'); solid(-13.8, 13.6, -.5, 1.75, 11.2, 11.4, 'boundary'); solid(-14, -13.6, -.5, 2.0, -1, 11.4, 'boundary')
 solid(-12.9, -5.5, 2.65, 2.95, 4.20, 11.2, 'ceil'); solid(-12.9, -7.0, 2.95, 5.7, 5.7, 11.2, 'stucco'); solid(-12.9, -5.5, PL, 8.2, 11.2, 13.8, 'grey')
-solid(7.6, 11.2, -.5, 3.4, -.5, 3.4, 'stucco'); solid(12.5, 12.75, -.5, 2.6, -.6, 5.0, 'boundary'); solid(12.5, 12.75, -.5, 2.6, 8.5, 11.2, 'boundary')
+solid(8.2, 11.8, -.5, 3.4, -.5, 3.4, 'stucco'); solid(12.5, 12.75, -.5, 2.6, -.6, 5.0, 'boundary'); solid(12.5, 12.75, -.5, 2.6, 8.5, 11.2, 'boundary')
 solid(4.9, 7.4, -.3, .12, 3.35, 3.47, 'plinth'); solid(7.28, 7.4, -.3, .12, 3.47, 4.2, 'plinth')
 shell((SX0, SX1, SZ0, SZ1)); skirting('bed1', h=.104, m='skirting')
 for a, b in ((BX - .5, 9), ): pass
@@ -277,7 +279,7 @@ with into('bed1'):
         q = .52 + i * .125
         if not 1.22 < q < 1.92: box(q - .018, q + .018, 2.33, 2.385, 4.157, 4.183, 'sheer')
     [spot_black(x, LU, z) for x, z in ((1.15, 2.78), (1.17, 3.85), (2.55, 2.75), (2.5, 3.83))]
-    for z in (1.93,): updown(.0, 3.53, z, 90); L['lamps'].append([.10, 3.66, z, 5, .06, 1, .66, .30, 'up'])
+    for z in (1.68,): updown(.0, 3.53, z, 90); L['lamps'].append([.15, 3.64, z, 2.2, .06, 1, .60, .24, 'up'])
     socket(.006, 2.68 - .2, 1.55, 90)
     for z0, z1 in ((3.288, 3.988), (2.030, 2.777)): rbox(.0, .07, 2.315, 2.385, z0 - .03, z1 + .03, 'white', .01); tube([(.05, 2.32, z0 - .01), (.05, 1.15, z0 - .01)], .003, 'white', 4)
 mirror('z', .006, 2.80, 3.27, 1.09, 2.25, 1)
@@ -318,11 +320,10 @@ with into('loft'):
 
 # ---------- loft bedroom ----------
 with into('loft'), at(0, LF, 0):
-    with at(0, 0, 3.55, 90): rbox(-.70, .70, .03, .22, .01, 2.03, 'wood', .012); bed(0, 0, 0, w=1.34, l=1.97, h=.47, headboard=0, cushions='knit', runner='runner', legs=False)
+    with at(0, 0, 3.47, 90): rbox(-.66, .66, .03, .22, .01, 2.03, 'wood', .012); bed(0, 0, 0, w=1.24, l=1.94, h=.47, headboard=0, cushions='knit', runner='runner', legs=False)
     lathe(.27, 0, 2.62, [(1e-4, 0), (.10, 0), (.02, .03), (.018, .46), (1e-4, .46)], 'black', 18); cyl(.27, .46, .49, 2.62, .19, 'counterwood', 30); mark('fx', .08, .46, 2.43, 2.81); socket(.006, .55, 2.72, 90, 2)
 with into('loft'):
-    for z in (3.14, 4.0): updown(.0, 3.53, z, 90)
-    for z in (3.14, 4.0): L['lamps'].append([.10, 3.66, z, 5, .06, 1, .66, .30, 'up'])
+    for z in (2.88, 3.48): updown(.0, 3.53, z, 90); L['lamps'].append([.15, 3.64, z, 2.2, .06, 1, .60, .24, 'up'])
     lamp(XC, 4.5, 3.05, 6, .2, (1, .78, .52))
     pendant(XC, 3.05, RI - .3, 4.55, h=.34, r=.13, style='ball')
 
@@ -359,7 +360,7 @@ with into('poolside'):
 
 # ---------- bathroom ----------
 with into('bath', 'lm'):
-    box(QE - .012, QE, 0, 2.4, -.15, QZ, 'patchwork', only='W'); box(QX - .0, QE, 0, 2.4, QZ - .012, QZ, 'marble', only='N'); box(QX - .012, QX, .93, 2.4, QZ, 1.95, 'pebble', only='W'); box(QX - .012, QX, .93, 1.87, 1.95, 2.40, 'pebble', only='W'); box(QX - .012, QX, .93, 2.4, 2.40, QS, 'pebble', only='W'); box(QX - .012, QX, 2.34, 2.4, 1.95, 2.40, 'pebble', only='W'); box(BX + WT, QX, .93, 2.4, QS - .03, QS, 'rock', only='NU'); box(5.89, QE, 0, .006, -.15, QZ, 'showerfloor', only='U'); box(5.55, QE, .0, 2.4, -.15, -.138, 'marble', only='S')
+    box(QE - .012, QE, 0, 2.6, -.15, QZ, 'patchwork', only='W'); box(5.75, QE, 2.4, 2.6, QZ - .012, QZ, 'marble', only='N'); box(QX - .0, QE, 0, 2.4, QZ - .012, QZ, 'marble', only='N'); box(QX - .012, QX, .93, 2.4, QZ, 1.95, 'pebble', only='W'); box(QX - .012, QX, .93, 1.87, 1.95, 2.40, 'pebble', only='W'); box(QX - .012, QX, .93, 2.4, 2.40, QS, 'pebble', only='W'); box(QX - .012, QX, 2.34, 2.4, 1.95, 2.40, 'pebble', only='W'); box(BX + WT, QX, .93, 2.4, QS - .03, QS, 'rock', only='NU'); box(5.89, QE, 0, .006, -.15, QZ, 'showerfloor', only='U'); box(5.55, QE, .0, 2.4, -.15, -.138, 'marble', only='S')
     box(5.37, 5.89, .72, .80, -.149, .97, 'granite', skip='N'); box(5.39, 5.40, .05, .72, -.149, .83, 'dark', only='W'); box(5.385, 5.89, 0, .72, .83, .955, 'marble', skip='UD'); box(5.89 - .01, 5.89, 0, .72, -.149, .83, 'marble', only='E')
 with into('bath'):
     for a, b in ((-.12, .33), (.35, .80)): [box(5.372, 5.392, y0, y1, p, q, 'dark') for p, q, y0, y1 in ((a, a + .05, .08, .69), (b - .05, b, .08, .69), (a + .05, b - .05, .08, .15), (a + .05, b - .05, .62, .69))]; sheet([(5.382, .15, a + .05), (5.382, .15, b - .05), (5.382, .62, b - .05), (5.382, .62, a + .05)], 'cane', (-1, 0, 0)); box(5.355, 5.372, .36, .52, b - .035, b - .022, 'steel')
@@ -374,8 +375,8 @@ with into('bath'):
     for i, x in enumerate((6.66, 6.42, 6.18, 5.96, 5.78)): r = .056 + .010 * (i % 3); tube([(x + .02 * math.sin(i * 3 + k), 2.34 + .015 * math.sin(k * 1.7 + i), -.14 + k * (QZ + .12) / 6) for k in range(7)], r, 'log', 12)
     spot_black(5.0, 2.4, 2.05); beam((5.89, .80, 1.0), (5.89, 2.3, 1.0), .012, .02, 'black')
 with into('bath', 'lm'), at(5.63, .80, .36): [box(*q, 'ceramic', skip='D') for q in ((-.17, .17, 0, .03, -.235, .235), (-.185, -.17, 0, .135, -.25, .25), (.17, .185, 0, .135, -.25, .25), (-.17, .17, 0, .135, -.25, -.235), (-.17, .17, 0, .135, .235, .25))]
-glass_screen('z', 5.89, -.15, 1.0, 2.3, .80); lamp(5.0, 2.28, 1.9, 14); lamp(5.3, 2.3, .6, 10); lamp(6.3, 2.2, 1.45, 4)
-[lamp(x, .13, z, w, .25, (1, .70, .34)) for x, z, w in ((.72, .5, 4), (.72, 1.5, 4), (1.2, 1.86, 5), (2.0, 1.86, 5), (2.46, 1.5, 5), (2.46, .5, 5))]; [lamp(x, y, .16, 2.6, .2, (1, .72, .38)) for x, y in ((.5, 3.15), (1.3, 2.85), (2.1, 2.4), (2.8, 1.75))]; [lamp(x, 1.14, .22, 1.6, .12, (1, .74, .42)) for x in (.44, 2.97)]; [lamp(x, 2.5, z, 3, .08) for x, z in ((1.15, 2.78), (1.17, 3.85), (2.55, 2.75), (2.5, 3.83))]
+glass_screen('z', 5.89, -.15, 1.0, 2.3, .80); lamp(5.0, 2.28, 1.9, 14); lamp(5.3, 2.3, .6, 10)
+[lamp(x, .13, z, w, .25, (1, .70, .34)) for x, z, w in ((.72, .5, 3), (.72, 1.5, 3), (1.2, 1.86, 3.2), (2.0, 1.86, 3.2), (2.46, 1.5, 3.2), (2.46, .5, 3.2))]; [lamp(x, y, .16, 2.6, .2, (1, .72, .38)) for x, y in ((.5, 3.15), (1.3, 2.85), (2.1, 2.4), (2.8, 1.75))]; [lamp(x, 1.14, .22, 1.6, .12, (1, .74, .42)) for x in (.44, 2.97)]; [lamp(x, 2.5, z, 3, .08) for x, z in ((1.15, 2.78), (1.17, 3.85), (2.55, 2.75), (2.5, 3.83))]
 
 # ---------- pool side ----------
 with into('poolside', 'lm'):
@@ -440,11 +441,11 @@ with into('poolside', 'lm'):
     f = lambda x: 5.15 + 1.0 * (-5.9 - x); slope(-5.9, -9.6, 4.9, 11.3, f, 'plank', False); slope(-5.9, -9.6, 4.9, 11.3, lambda x: f(x) + .16, 'rooftile', True); slope(-13.0, -9.6, 4.9, 11.3, lambda x: 8.85 - 1.0 * (-9.6 - x), 'rooftile', True); face([(-7.0, 5.7, 5.7), (-9.6, 8.8, 5.7), (-12.9, 5.7, 5.7)], 'stucco')
 with into('poolside'): beam((-5.9, 5.22, 4.9), (-5.9, 5.22, 11.3), .08, .2, 'black'); beam((-5.9, 5.24, 4.9), (-9.6, 8.94, 4.9), .05, .24, 'black')
 # ---------- second cabana and the gate, seen from the garden ----------
-gable(9.4, 6.5, 6.7, 2.2, 12.1, 2.2, -.5, 4.35, 'garden')
-with into('garden', 'lm'): face([(7.6, 3.4, 3.4), (11.2, 3.4, 3.4), (9.4, 6.3, 3.4)], 'stucco'); quad([(12.49, .0, 5.0), (12.49, .0, 8.5), (12.49, 1.75, 8.5), (12.49, 1.75, 5.0)], 'post', (-1, 0, 0)); box(12.3, 12.6, GR, 0, 4.9, 8.6, 'plinth')
+gable(10.0, 6.5, 7.35, 2.3, 12.65, 2.3, -.5, 4.35, 'garden')
+with into('garden', 'lm'): face([(8.2, 3.4, 3.4), (11.8, 3.4, 3.4), (10.0, 6.3, 3.4)], 'stucco'); quad([(12.49, .0, 5.0), (12.49, .0, 8.5), (12.49, 1.75, 8.5), (12.49, 1.75, 5.0)], 'post', (-1, 0, 0)); box(12.3, 12.6, GR, 0, 4.9, 8.6, 'plinth')
 with into('garden'):
-    for a, b, y0, y1 in ((7.9, 8.7, .1, 2.2), (9.6, 10.5, 0, 2.3), (9.3, 10.2, 2.9, 4.8)): box(a, b, y0, y1, 3.4, 3.44, 'dark', only='SEW'); box(a + .08, b - .08, y0 + .1, y1 - .08, 3.441, 3.45, 'curtain', only='S')
-    box(9.1, 10.4, 2.78, 2.86, 3.4, 4.1, 'black'); [rail(p, q, .9, .11) for p, q in (((9.12, 2.86, 4.08), (10.38, 2.86, 4.08)), ((9.12, 2.86, 3.45), (9.12, 2.86, 4.08)), ((10.38, 2.86, 3.45), (10.38, 2.86, 4.08)))]; pendant(9.4, 3.95, 6.1, 4.9, h=.5, r=.2, style='ball')
+    for a, b, y0, y1 in ((8.5, 9.3, .1, 2.2), (10.2, 11.1, 0, 2.3), (9.55, 10.45, 2.9, 4.8)): box(a, b, y0, y1, 3.4, 3.44, 'dark', only='SEW'); box(a + .08, b - .08, y0 + .1, y1 - .08, 3.441, 3.45, 'curtain', only='S')
+    box(9.35, 10.65, 2.78, 2.86, 3.4, 4.1, 'black'); [rail(p, q, .9, .11) for p, q in (((9.37, 2.86, 4.08), (10.63, 2.86, 4.08)), ((9.37, 2.86, 3.45), (9.37, 2.86, 4.08)), ((10.63, 2.86, 3.45), (10.63, 2.86, 4.08)))]; pendant(10.0, 3.95, 6.1, 4.9, h=.5, r=.2, style='ball')
     for z in (5.0, 5.85, 6.72, 7.6, 8.45): beam((12.45, GR, z), (12.45, 2.35, z), .06, .08, 'black')
     for y in (1.75, .95, .05): beam((12.45, y, 5.0), (12.45, y, 8.5), .05, .05, 'black')
     for a, b in ((11.9, 12.7), (13.4, 12.7)): quad([(a, 2.45, 4.6), (b, 2.95, 4.6), (b, 2.95, 8.9), (a, 2.45, 8.9)], 'rooftile', (0, 1, 0)); quad([(a, 2.42, 4.6), (b, 2.92, 4.6), (b, 2.92, 8.9), (a, 2.42, 8.9)], 'plank', (0, -1, 0))
@@ -453,7 +454,7 @@ with into('garden'):
 bed_of('broad', 'poolside', -.80, -.30, .9, 5.9, GR, per_m2=3.6, h=1.3); bed_of('broad', 'veranda', 4.5, 5.2, 4.6, 6.3, GR, per_m2=5, h=.9); bed_of('ginger', 'garden', 4.95, 7.3, 3.5, 4.15, .05, per_m2=6, h=1.5); bed_of('broad', 'garden', 5.0, 6.6, 4.5, 5.1, GR, per_m2=3, h=.6)
 bed_of('heliconia', 'poolside', -4.55, -3.85, -.68, -.1, PL, per_m2=12, h=2.3); bed_of('heliconia', 'poolside', -1.18, -.55, -.68, -.15, PL, per_m2=12, h=2.1); bed_of('broad', 'poolside', -5.1, -4.72, -.3, .5, PL, per_m2=7, h=.6)
 bed_of('broad', 'poolside', -9.5, -7.9, 1.55, 2.0, PL, per_m2=4, h=.7); bed_of('fern', 'poolside', -5.7, -4.95, 2.85, 3.5, PL, per_m2=7, h=.55)
-bed_of('heliconia', 'garden', -3.6, 11.6, 10.45, 11.1, GR, per_m2=4.5, h=2.4); bed_of('ginger', 'garden', .5, 11.6, 10.0, 10.5, GR, per_m2=4, h=1.5); bed_of('broad', 'garden', 7.5, 11.4, 4.2, 4.8, GR, per_m2=4, h=1.0); bed_of('ginger', 'garden', 12.0, 12.4, 8.7, 10.4, GR, per_m2=5, h=1.4)
+bed_of('heliconia', 'garden', -3.6, 11.6, 10.45, 11.1, GR, per_m2=4.5, h=2.4); bed_of('ginger', 'garden', .5, 11.6, 10.0, 10.5, GR, per_m2=4, h=1.5); bed_of('broad', 'garden', 8.0, 11.9, 4.2, 4.8, GR, per_m2=4, h=1.0); bed_of('ginger', 'garden', 12.0, 12.4, 8.7, 10.4, GR, per_m2=5, h=1.4)
 lawn('garden', -.87, 1.0, TE + .05, 7.9, GR); lawn('garden', 1.0, 6.4, TE + .05, 9.0, GR); lawn('garden', 2.2, 6.4, 9.0, 9.95, GR); lawn('garden', -.87, -.2, S0, TE, GR)
 palm('garden', 1.6, 10.6, GR, 5.2, 2.3); palm('garden', 6.8, 10.7, GR, 4.4, 2.1); tree('garden', 4.4, 11.9, GR, 5.0, 1.7); tree('garden', 10.2, 11.9, GR, 5.2, 1.8); tree('garden', -2.0, 12.3, GR, 4.6, 1.5)
 tree('garden', 5.9, 5.3, GR, 2.3, .75); tree('garden', -13.4, 6.9, PL, 4.6, 1.5)
