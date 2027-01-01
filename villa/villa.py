@@ -468,7 +468,7 @@ leafshade((1.2, VF, 6.1), (1, 0, .3)); leafshade((-.18, 1.3, 2.4), (0, -.4, 1))
 
 # ---------- stops in the room bar ----------
 L['start'] = 'bedside'  # the tour opens on the bed under the arch
-spot('bed1', 'Ground-floor bedroom', 3.30, .62, 129, -5); spot('bedside', 'Bed and desk', 3.05, 3.42, 49, -3)
+spot('bed1', 'Ground-floor bedroom', 3.30, .62, 129, -5); spot('bedside', 'Bed and desk', 3.05, 3.42, 40, -3)
 spot('loft', 'Loft bedroom', 2.62, 2.68, 120, -13, y=LF, fov=74); spot('balcony', 'Balcony', 2.0, 5.25, 168, -12, y=LF)
 spot('bath', 'Bathroom', 4.66, .36, 232, -11, fov=78); spot('veranda', 'Veranda', 2.05, 9.3, 2, 6, y=GR)
 spot('pool', 'Pool', -4.95, 10.35, 311, -3, y=PL); spot('deck', 'Pool deck', -5.6, 7.4, 348, -7, y=PL); spot('garden', 'Garden', 7.6, 9.2, 58, 5, y=GR); spot('dining', 'Restaurant', -6.45, 7.0, 104, -4, y=PL)

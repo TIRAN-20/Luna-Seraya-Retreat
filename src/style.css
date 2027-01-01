@@ -50,4 +50,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   :root{--edge:12px}
   #plan{left:var(--edge);top:64px;width:auto}#rooms button{min-height:44px}
 }
+/* small phones: the lit room button already says where you are, so the bar keeps only the name */
+@media (max-width:480px){:root:not(.embed) body:not(.embed) #top p{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}:root:not(.embed) body:not(.embed) #top a{padding-right:16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
